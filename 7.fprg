@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="7"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 05:29:15 PM"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLUdNQjdJQ0M7MjAyNi0xMi0xMDswNDo1ODo1OCBQTTsyNjY2"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLUdNQjdJQ0M7MjAyNi0xMi0xMDswNToyOToxNSBQTTsyOzI3Njc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="a&lt;=b and b&lt;=c">
+                <then>
+                    <output expression="&quot;Ha&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Yo'q&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

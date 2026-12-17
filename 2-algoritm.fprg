@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="2-algoritm"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 05:16:35 PM"/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLUdNQjdJQ0M7MjAyNi0xMi0wMTswNToxMTo1NSBQTTsyNjUz"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLUdNQjdJQ0M7MjAyNi0xMi0wMTswNToxNjozNSBQTTsxOzI3NjQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ism" type="String" array="False" size=""/>
+            <input variable="ism"/>
+            <output expression="&quot;Salom &quot; &amp;ism" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
